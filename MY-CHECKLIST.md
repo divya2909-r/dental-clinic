@@ -1,3 +1,5 @@
+ .
+
 # My checklist
 
 You will build a website for a made-up dental clinic. AI writes most of the code. You check it, test it and learn to explain it.
@@ -138,12 +140,12 @@ git config --global user.email "you@example.com"
 
 ## Step 5: Filter and phone view
 
-- [ ] Do the step with AI
+- [X] Do the step with AI
 
 **You should see**
 
-- [ ] Only braces when you choose "braces", even after a refresh
-- [ ] Nothing moves sideways on your phone, after you save and push
+- [X] Only braces when you choose "braces", even after a refresh
+- [X] Nothing moves sideways on your phone, after you save and push
 
 **Remember:** the category is in the web address, so people can share it.
 
