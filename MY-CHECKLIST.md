@@ -101,12 +101,12 @@ git config --global user.email "you@example.com"
 
 ## Step 2: Header, footer and home page
 
-- [ ] Do the step with AI
+- [X] Do the step with AI
 
 **You should see**
 
-- [ ] Your clinic name, a sentence and a button to Treatments
-- [ ] The same header and footer on the page, with "demo website" in the footer
+- [X] Your clinic name, a sentence and a button to Treatments
+- [X] The same header and footer on the page, with "demo website" in the footer
 
 **Remember:** a **component** is one reusable piece of a page, such as the header.
 
