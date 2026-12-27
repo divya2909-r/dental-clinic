@@ -112,14 +112,14 @@ git config --global user.email "you@example.com"
 
 ## Step 3: Put it on the internet
 
-- [ ] On GitHub, press **New repository**. Name it `dental-clinic`, choose **Public**, and don't add any files
-- [ ] Copy its address
-- [ ] Choose Claude and type `Start Step 3`. It gives you the commands. Type them yourself
-- [ ] In Vercel, choose **Add New → Project**, choose `dental-clinic` and press **Deploy**
+- [X] On GitHub, press **New repository**. Name it `dental-clinic`, choose **Public**, and don't add any files
+- [X] Copy its address
+- [X] Choose Claude and type `Start Step 3`. It gives you the commands. Type them yourself
+- [X] In Vercel, choose **Add New → Project**, choose `dental-clinic` and press **Deploy**
 
 **You should see**
 
-- [ ] Your website on your phone, from the Vercel link. Send this link to your mentor
+- [X] Your website on your phone, from the Vercel link. Send this link to your mentor
 
 **Remember:** GitHub keeps your code. Vercel runs your website, and updates it after every `git push`.
 
