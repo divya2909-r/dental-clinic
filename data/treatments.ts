@@ -217,4 +217,40 @@ export const treatments: Treatment[] = [
       "Custom tooth-coloured crown",
     ],
   },
+  { 
+title: "Root Canal Treatment",
+    slug: "root-canal-treatment",
+    category: "checkup",
+    dentist: "Dr. Ananya Rao",
+    durationMinutes: 30,
+    priceFromInr: 500,
+    summary:
+      "A calm, thorough check of your teeth and gums to spot small problems early.",
+    image: {
+      src: "/routine-checkup.jpg",
+      alt: "Dentist performing a routine dental checkup with a mirror under clinic lighting",
+    },
+    steps: [
+      {
+        title: "Quick conversation",
+        details:
+          "We ask about any sensitivity or discomfort before looking at your teeth.",
+      },
+      {
+        title: "Tooth and gum check",
+        details:
+          "The dentist gently checks each tooth and your gums for early signs of wear or decay.",
+      },
+      {
+        title: "Care plan",
+        details:
+          "You leave with simple home care tips and a clear explanation of next steps, if needed.",
+      },
+    ],
+    included: [
+      "Full mouth visual exam",
+      "Gum health check",
+      "Personal brushing and flossing advice",
+    ],
+  }, 
 ];

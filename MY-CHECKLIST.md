@@ -151,8 +151,8 @@ git config --global user.email "you@example.com"
 
 ## Before you stop
 
-- [ ] **Without AI:** copy one treatment in `data/treatments.ts` and change its words
-- [ ] In `NOTES.md`, write one thing AI got wrong, how you noticed and how it was fixed
+- [X] **Without AI:** copy one treatment in `data/treatments.ts` and change its words
+- [X] In `NOTES.md`, write one thing AI got wrong, how you noticed and how it was fixed
 
 ---
 
