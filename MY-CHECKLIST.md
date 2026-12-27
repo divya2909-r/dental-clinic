@@ -125,14 +125,14 @@ git config --global user.email "you@example.com"
 
 ## Step 4: Treatments
 
-- [ ] Do the step with AI
-- [ ] Read the six treatments in `data/treatments.ts` and correct the words
-- [ ] Put free photos in the `public` folder. [Pexels](https://www.pexels.com) has some. Check the licence
+- [X] Do the step with AI
+- [X] Read the six treatments in `data/treatments.ts` and correct the words
+- [X] Put free photos in the `public` folder. [Pexels](https://www.pexels.com) has some. Check the licence
 
 **You should see**
 
-- [ ] Six cards on `/treatments`, and each one opens its own page
-- [ ] "Not found" when you open `/treatments/abc`
+- [X] Six cards on `/treatments`, and each one opens its own page
+- [X] "Not found" when you open `/treatments/abc`
 
 **Remember:** the same card is used six times, each time with different information. That information is called **props**.
 
