@@ -35,6 +35,12 @@ export const treatment = defineType({
       validation: (rule) => rule.required().integer().positive(),
     }),
     defineField({
+      name: "visits",
+      title: "Number of Visits",
+      type: "number",
+      validation: (rule) => rule.integer().positive(),
+    }),
+    defineField({
       name: "priceFromInr",
       title: "Starting price (INR)",
       type: "number",
