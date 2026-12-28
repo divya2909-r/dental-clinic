@@ -162,22 +162,22 @@ git config --global user.email "you@example.com"
 
 **You do first**
 
-- [ ] Open [sanity.io/manage](https://www.sanity.io/manage) and create a project. If it shows commands to run, skip them
-- [ ] Check that it has a **public** dataset called `production`. If not, create it
-- [ ] In the **API** settings, find **CORS origins**. Add `http://localhost:3000` and your Vercel link, with no `/` at the end. Allow credentials for both
-- [ ] Copy the **project ID**
+- [X] Open [sanity.io/manage](https://www.sanity.io/manage) and create a project. If it shows commands to run, skip them
+- [X] Check that it has a **public** dataset called `production`. If not, create it
+- [X] In the **API** settings, find **CORS origins**. Add `http://localhost:3000` and your Vercel link, with no `/` at the end. Allow credentials for both
+- [X] Copy the **project ID**
 
 **Then**
 
-- [ ] Do the step with AI. Type your project ID into `.env.local` yourself
-- [ ] In Vercel, open **Settings → Environment Variables** and add the same two values. Do this **before** you push
-- [ ] Press `Ctrl+C` to stop `npm run dev`, then start it again
-- [ ] Open `http://localhost:3000/studio` and sign in
-- [ ] Add your dentists, then your six treatments. Press **Publish** on each one
+- [X] Do the step with AI. Type your project ID into `.env.local` yourself
+- [X] In Vercel, open **Settings → Environment Variables** and add the same two values. Do this **before** you push
+- [X] Press `Ctrl+C` to stop `npm run dev`, then start it again
+- [X] Open `http://localhost:3000/studio` and sign in
+- [X] Add your dentists, then your six treatments. Press **Publish** on each one
 
 **You should see**
 
-- [ ] All your dentists and treatments in the Studio
+- [X] All your dentists and treatments in the Studio
 
 **Remember:** a **CMS** is a place where staff edit a website without code. Sanity is our CMS.
 
