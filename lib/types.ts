@@ -1,24 +1,31 @@
-export type TreatmentCategory = "checkup" | "cleaning" | "braces" | "implants";
+import type { SanityImageSource } from "@sanity/image-url";
 
-export type TreatmentImage = {
-  src: string;
-  alt: string;
-};
+export type Category = "checkup" | "cleaning" | "braces" | "implants";
 
-export type TreatmentStep = {
-  title: string;
-  details: string;
-};
-
-export type Treatment = {
+export interface TreatmentCardData {
   title: string;
   slug: string;
-  category: TreatmentCategory;
+  category: Category;
   dentist: string;
   durationMinutes: number;
   priceFromInr: number;
-  summary: string;
-  image: TreatmentImage;
-  steps: TreatmentStep[];
-  included: string[];
-};
+  summary: string | null;
+  image: SanityImageSource & { alt: string };
+}
+
+export interface TreatmentDetail extends TreatmentCardData {
+  steps: { _key: string; title: string; details: string }[] | null;
+  included: string[] | null;
+}
+
+export interface TreatmentOption {
+  title: string;
+  slug: string;
+}
+
+export interface Dentist {
+  _id: string;
+  name: string;
+  speciality: string;
+  bio: string | null;
+}

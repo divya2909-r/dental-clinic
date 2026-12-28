@@ -1,9 +1,10 @@
 import Link from "next/link";
 import TreatmentCard from "@/components/TreatmentCard";
-import { treatments } from "@/data/treatments";
-import type { TreatmentCategory } from "@/lib/types";
+import type { Category, TreatmentCardData } from "@/lib/types";
+import { client } from "@/sanity/client";
+import { treatmentsQuery } from "@/sanity/queries";
 
-const categories: { value: TreatmentCategory; label: string }[] = [
+const categories: { value: Category; label: string }[] = [
   { value: "checkup", label: "Checkup" },
   { value: "cleaning", label: "Cleaning" },
   { value: "braces", label: "Braces" },
@@ -20,6 +21,12 @@ export default async function TreatmentsPage({
     ? params.category[0]
     : params.category;
   const activeCategory = rawCategory?.trim().toLowerCase() || "";
+
+  const treatments = await client.fetch<TreatmentCardData[]>(
+    treatmentsQuery,
+    {},
+    { next: { revalidate: 60 } },
+  );
 
   const filteredTreatments = activeCategory
     ? treatments.filter((treatment) => treatment.category === activeCategory)
@@ -74,7 +81,7 @@ export default async function TreatmentsPage({
       {filteredTreatments.length > 0 ? (
         <div className="mt-8 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {filteredTreatments.map((treatment) => (
-            <TreatmentCard key={treatment.slug} treatment={treatment} />
+            <TreatmentCard key={treatment.slug} item={treatment} />
           ))}
         </div>
       ) : (
