@@ -183,19 +183,19 @@ git config --global user.email "you@example.com"
 
 ## Step 7: Show Sanity's treatments on the website
 
-- [ ] Do the step with AI, then save and push
-- [ ] Open the Studio on your **live** link (add `/studio`). Change one price and press **Publish**
+- [X] Do the step with AI, then save and push
+- [X] Open the Studio on your **live** link (add `/studio`). Change one price and press **Publish**
 
 **You should see**
 
-- [ ] The new price on the live website. Wait one minute, then refresh twice
+- [X] The new price on the live website. Wait one minute, then refresh twice
 
 **Remember:** the server keeps each page for about 60 seconds, so a change is not instant.
 
 ## Before you stop
 
-- [ ] **Without AI:** in `sanity/schemaTypes/treatment.ts`, copy the `durationMinutes` part. Name the copy `visits`, change its title to "Number of visits", and delete only `.required()` from it. Check that it shows in the Studio
-- [ ] Write one AI mistake in `NOTES.md`
+- [X] **Without AI:** in `sanity/schemaTypes/treatment.ts`, copy the `durationMinutes` part. Name the copy `visits`, change its title to "Number of visits", and delete only `.required()` from it. Check that it shows in the Studio
+- [X] Write one AI mistake in `NOTES.md`
 
 ---
 
