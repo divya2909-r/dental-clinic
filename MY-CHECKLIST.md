@@ -235,29 +235,29 @@ git config --global user.email "you@example.com"
 
 ## Step 10: Check it is safe
 
-- [ ] Stay on Claude and type `Start Step 10`. It only looks, and changes nothing
-- [ ] For each problem, ask: `How can I check this myself?`
+- [X] Stay on Claude and type `Start Step 10`. It only looks, and changes nothing
+- [X] For each problem, ask: `How can I check this myself?`
 
 **You should see**
 
-- [ ] No `.env.local` file on GitHub
+- [X] No `.env.local` file on GitHub
 
 **Remember:** people can skip your form and send data directly, so the server must always check.
 
 ## Step 11: Last pages and checks
 
-- [ ] Do the step with AI
+- [X] Do the step with AI
 
 **You should see**
 
-- [ ] A friendly page when you open a wrong address, such as `/hello`
-- [ ] Every link, button and box works with only the `Tab` and `Enter` keys
+- [X] A friendly page when you open a wrong address, such as `/hello`
+- [X] Every link, button and box works with only the `Tab` and `Enter` keys
 
 ## Before you stop
 
-- [ ] **Without AI:** change the words "Enter your name" in `app/(site)/appointment/actions.ts`, and see it on the form
-- [ ] Write one AI mistake in `NOTES.md`
-- [ ] Send one test request on the **live** website
+- [X] **Without AI:** change the words "Enter your name" in `app/(site)/appointment/actions.ts`, and see it on the form
+- [X] Write one AI mistake in `NOTES.md`
+- [X] Send one test request on the **live** website
 
 ---
 

@@ -13,7 +13,10 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Sparklebeam Dental",
+  title: {
+    default: "Sparklebeam Dental",
+    template: "%s | Sparklebeam Dental",
+  },
   description:
     "Gentle, everyday dental care designed to keep your smile healthy and bright.",
 };

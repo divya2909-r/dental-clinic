@@ -1,8 +1,15 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import TreatmentCard from "@/components/TreatmentCard";
 import type { Dentist, TreatmentCardData } from "@/lib/types";
 import { client } from "@/sanity/client";
 import { dentistsQuery, popularTreatmentsQuery } from "@/sanity/queries";
+
+export const metadata: Metadata = {
+  title: "Sparklebeam Dental",
+  description:
+    "Gentle, everyday dental care at Sparklebeam Dental. Browse popular treatments, meet our dentists, and request an appointment.",
+};
 
 export const revalidate = 60;
 

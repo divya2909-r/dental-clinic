@@ -28,7 +28,11 @@ export async function generateMetadata({
   const { slug } = await params;
   const item = await getTreatment(slug);
   if (!item) return {};
-  return { title: item.title, description: item.summary ?? undefined };
+  return {
+    title: item.title,
+    description:
+      item.summary ?? `Learn about ${item.title} at Sparklebeam Dental.`,
+  };
 }
 
 export default async function TreatmentPage({ params }: PageProps) {

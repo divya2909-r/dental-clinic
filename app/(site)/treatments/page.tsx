@@ -1,8 +1,15 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import TreatmentCard from "@/components/TreatmentCard";
 import type { Category, TreatmentCardData } from "@/lib/types";
 import { client } from "@/sanity/client";
 import { treatmentsQuery } from "@/sanity/queries";
+
+export const metadata: Metadata = {
+  title: "Treatments",
+  description:
+    "Browse checkups, teeth cleaning, braces, and dental implants at Sparklebeam Dental.",
+};
 
 const categories: { value: Category; label: string }[] = [
   { value: "checkup", label: "Checkup" },
