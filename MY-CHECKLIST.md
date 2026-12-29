@@ -265,12 +265,12 @@ git config --global user.email "you@example.com"
 
 ## Step 12: Finish
 
-- [ ] Finish any open steps. If something still doesn't work at 1 pm, remove its links from the website
-- [ ] Test your live link on [PageSpeed Insights](https://pagespeed.web.dev), for mobile. Write the score in `NOTES.md`
-- [ ] Do the step with AI, fix the biggest problem, and write the new score
-- [ ] Write `README.md` in your own words. Claude will ask you questions to help
-- [ ] Remove any starter words and pictures
-- [ ] Explain the whole project aloud in two minutes
+- [X] Finish any open steps. If something still doesn't work at 1 pm, remove its links from the website
+- [X] Test your live link on [PageSpeed Insights](https://pagespeed.web.dev), for mobile. Write the score in `NOTES.md`
+- [X] Do the step with AI, fix the biggest problem, and write the new score
+- [X] Write `README.md` in your own words. Claude will ask you questions to help
+- [X] Remove any starter words and pictures
+- [X] Explain the whole project aloud in two minutes
 
 ## Afternoon
 

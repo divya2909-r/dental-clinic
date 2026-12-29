@@ -1,4 +1,53 @@
+Sparklebeam Dental is a demo website for a made-up dental clinic where patients can browse treatments, enter their details, and request an appointment.
+
+**Live link**
+[https://dental-clinic-murex-five.vercel.app](https://dental-clinic-murex-five.vercel.app) — the live address where anyone can open the website from anywhere.
+
+
+
+> * **Next.js:** Works as the back office — it builds pages, checks appointment forms, and handles requests.
+>
+>   * **Sanity:** A content management system (CMS) where staff can update treatments, dentists, and prices without changing code.
+>   * **Supabase:** Acts as a locked cabinet that stores private patient appointment requests so only the back office (and the project owner) can access them.
+>   * **Vercel:** Deploys and hosts the live website and updates it automatically after every `git push`
+
+
+
+> **How to run it locally**
+>
+> 1. Run `npm install`
+> 2. Create `.env.local` with these four environment variable names (and your own values):
+>
+>    * `NEXT_PUBLIC_SANITY_PROJECT_ID`
+>    * `NEXT_PUBLIC_SANITY_DATASET`
+>    * `SUPABASE_URL`
+>    * `SUPABASE_SECRET_KEY`
+> 3. Run `npm run dev` and open `http://localhost:3000`
+>
+
+**How I used AI and checked it**
+I used AI by giving it step-by-step prompts and plans, and I checked its work by running the site in the terminal, testing every page and form in the browser, and verifying GitHub, Sanity, and Supabase myself.
+
+**What was hard**
+Setting up the `SUPABASE_URL` was hard because an extra path at the end caused an error when submitting the appointment form, and I had to debug it using the server logs and restart the dev server.
+
+**What I would improve next**
+I would add Sanity webhooks (on-demand revalidation) so published price and treatment changes update immediately instead of waiting for the 60-second timer
+
+
+
+
+
+
+
+
+
+
+
+
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+
 
 ## Getting Started
 
