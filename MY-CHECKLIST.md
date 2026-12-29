@@ -1,4 +1,4 @@
- .
+ 
 
 # My checklist
 
@@ -205,18 +205,18 @@ git config --global user.email "you@example.com"
 
 **You do first**
 
-- [ ] In [Supabase](https://supabase.com/dashboard), create a free project. Choose a region near India. Keep the database password somewhere safe
+- [X] In [Supabase](https://supabase.com/dashboard), create a free project. Choose a region near India. Keep the database password somewhere safe
 
 **Then**
 
-- [ ] Do the step with AI. It gives you some SQL, the language for databases
-- [ ] In Supabase, open **SQL Editor**, paste it and press **Run**
-- [ ] In the project settings, find the **project URL** and the **secret key**. Type both into `.env.local` yourself
-- [ ] Add the same two values in Vercel
+- [X] Do the step with AI. It gives you some SQL, the language for databases
+- [X] In Supabase, open **SQL Editor**, paste it and press **Run**
+- [X] In the project settings, find the **project URL** and the **secret key**. Type both into `.env.local` yourself
+- [X] Add the same two values in Vercel
 
 **You should see**
 
-- [ ] An empty table called `appointment_requests` in the **Table Editor**
+- [X] An empty table called `appointment_requests` in the **Table Editor**
 
 **Remember:** treatments are public, so they are in Sanity. Requests are private, so they are in Supabase. The **secret key** opens the database, so never share it.
 
