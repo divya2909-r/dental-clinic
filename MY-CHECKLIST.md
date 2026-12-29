@@ -222,14 +222,14 @@ git config --global user.email "you@example.com"
 
 ## Step 9: Build the form
 
-- [ ] Do the step with AI
-- [ ] Stop and start `npm run dev`
+- [X] Do the step with AI
+- [X] Stop and start `npm run dev`
 
 **You should see** (use made-up names and numbers)
 
-- [ ] Empty form: a message under every box
-- [ ] Old date and phone number `123`: two messages, and your other answers stay
-- [ ] Good form: the thank-you page, and one new row in Supabase
+- [X] Empty form: a message under every box
+- [X] Old date and phone number `123`: two messages, and your other answers stay
+- [X] Good form: the thank-you page, and one new row in Supabase
 
 **Remember:** the browser sends the form, the **server** checks it, and Supabase saves it.
 
